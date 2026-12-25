@@ -65,3 +65,7 @@ xcodebuild -project YukimachiMonitor.xcodeproj -scheme YukimachiMonitor -configu
 ## ライセンス
 
 [MIT License](LICENSE)
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
